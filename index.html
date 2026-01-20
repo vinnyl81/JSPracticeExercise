@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            max-width: 80%;
+            margin: auto;
+            font-size: 9.5px;
+        }
+
+        header{
+            margin-top: 40px;
+            margin-bottom: 20px;
+            background-color: cadetblue;
+            padding: 5px;
+            text-align: center;
+        }
+
+        p{
+            max-width: 98%;
+            margin: 20px;
+            text-align: justify;
+
+        }
+    </style>
+    <script>
+
+        function myFunction(){
+            alert("Welcome to my page!")
+        }
+
+        function colorChange(){
+            document.getElementById("p1").style.backgroundColor='lightblue';
+            document.getElementById("p3").style.backgroundColor='lightblue';
+        }
+
+        function colorNormal(){
+            document.getElementById("p1").style.backgroundColor='white';
+            document.getElementById("p3").style.backgroundColor='white';
+        }
+
+        function alertBox(){
+            alert("You double clicked the 2nd paragraph!");
+        }
+
+        function whyCopy(){
+            let reason = prompt("Why did you copy?", "Reasoning:");
+        }
+
+    </script> 
+</head>
+<body onload="myFunction()">
+    <header><h1>Header</h1></header>
+
+    <p id="p1" onmouseover="colorChange()" onmouseout="colorNormal()">Lorem ipsum dolor sit amet, 
+        consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna 
+        aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip 
+        ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse 
+        cillumdolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt 
+        in culpa qui officia deserunt mollit anim id est laborum</p>
+
+    <p id="p2" ondblclick="alertBox()">Sed ut perspiciatis unde omnis iste natus error sit voluptatem 
+        accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis 
+        et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit 
+        aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi 
+        nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, 
+        sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. 
+        Ut enim ad minima veniam,quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
+        ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil 
+        molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla.</p>
+
+    <p id="p3">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti 
+        atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique 
+        sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum 
+        facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil 
+        impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor 
+        repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et 
+        voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, 
+        ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.</p>
+
+    <p id="p4" oncopy="whyCopy()">Quisque libero metus, condimentum nec, tempor a, commodo mollis, magna. Vestibulum ullamcorper mauris at 
+        ligula. Fusce fermentum. Nullam cursus lacinia erat. Praesent blandit laoreet nibh. Fusce convallis metus id felis 
+        luctus adipiscing. Pellentesque egestas, neque sit amet convallis pulvinar, justo nulla eleifend augue, ac auctor orci 
+        leo non est. Quisque id mi. Ut tincidunt tincidunt erat. Etiam feugiat lorem non metus. Vestibulum dapibus nunc ac augue. 
+        Curabitur vestibulum aliquam leo. Praesent egestas neque eu enim. In hac habitasse platea dictumst. Fusce a quam. Etiam 
+        ut purus mattis mauris sodales aliquam. Curabitur nisi. Quisque malesuada placerat nisl. Nam ipsum risus, rutrum vitae, 
+        vestibulum eu, molestie vel, lacus. Sed augue ipsum, egestas nec, vestibulum et, malesuada adipiscing, dui. Vestibulum facilisis, 
+        purus nec pulvinar iaculis, ligula mi congue nunc, vitae euismod ligula urna in dolor. Mauris sollicitudin fermentum libero. 
+        Praesent nonummy mi in odio. Nunc interdum lacus sit amet orci. Vestibulum rutrum, mi nec elementum vehicula, eros quam gravida nisl, 
+        id fringilla neque ante vel mi.Morbi mollis tellus ac sapien. Phasellus volutpat, metus eget egestas mollis, lacus lacus blandit dui, 
+        id egestas quam mauris ut lacus. Fusce vel dui</p>
+    
+    
+</body>
+</html>
